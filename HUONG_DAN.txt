@@ -1,0 +1,6 @@
+Mở terminal trong thư mục này rồi gõ:
+
+    g++ -std=c++17 -Wall *.cpp -o main.exe
+    main.exe
+
+Trong PowerShell (terminal mặc định của VS Code) gõ .\main.exe thay cho main.exe.
